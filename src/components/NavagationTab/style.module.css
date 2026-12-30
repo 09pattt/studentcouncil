@@ -1,0 +1,7 @@
+.header {
+  position: fixed;
+  inset: 0;
+
+  background: #ff6090a0;
+  backdrop-filter: blur(2rem);
+}
